@@ -11,11 +11,11 @@ class Varazspalca {
     private String anyag;
     private int toltet;
 
-    public Varazspalca(String mag, double hossz, String anyag) {
+    public Varazspalca(String mag, double hossz, String anyag,int toltet) {
         this.mag = mag;
         this.hossz = hossz;
         this.anyag = anyag;
-        this.toltet = 10;
+        this.toltet = toltet;
     }
 
     public String varazsol() {
@@ -49,5 +49,10 @@ class Varazspalca {
 
     public String allapot() {
         return "Mag: " + mag + ", Hossz: " + hossz + ", Anyag: " + anyag + ", Töltet: " + toltet;
+    }
+    public boolean egyforma(Varazspalca masik) {
+        return this.mag.equals(masik.mag)
+                && this.hossz == masik.hossz
+                && this.anyag.equals(masik.anyag);
     }
 }
